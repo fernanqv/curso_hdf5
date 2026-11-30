@@ -6,6 +6,7 @@
   "customizations": {
     "vscode": {
       "settings": {
+        "python.useEnvironmentsExtension": false,
         "python.defaultInterpreterPath": "${containerWorkspaceFolder}/.pixi/envs/default/bin/python"
       },
       "extensions": ["ms-python.python", "ms-toolsai.jupyter"]
