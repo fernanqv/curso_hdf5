@@ -1,0 +1,14 @@
+{
+  "name": "hdf5",
+  "build": { "dockerfile": "Dockerfile", "context": ".." },
+  "postCreateCommand": "pixi install --locked && pixi run --locked python -m ipykernel install --user --name hdf5 --display-name 'Python (hdf5)'",
+  "waitFor": "postCreateCommand",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "${containerWorkspaceFolder}/.pixi/envs/default/bin/python"
+      },
+      "extensions": ["ms-python.python", "ms-toolsai.jupyter"]
+    }
+  }
+}

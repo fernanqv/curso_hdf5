@@ -1,0 +1,18 @@
+[workspace]
+name = "hdf5"
+version = "0.1.0"
+description = "Prácticas de almacenamiento HDF5"
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-64", "osx-arm64", "win-64"]
+
+[dependencies]
+python = "3.11.*"
+numpy = ">=1.26,<3"
+h5py = ">=3.10,<4"
+hdf5 = { version = ">=1.14,<2", build = "nompi_*" }
+jupyterlab = ">=4,<5"
+ipykernel = ">=6,<8"
+
+[tasks]
+lab = "jupyter lab"
+
