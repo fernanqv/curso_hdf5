@@ -1,4 +1,3 @@
 {
-    "python.useEnvironmentsExtension": false,
-    "python.defaultInterpreterPath": "${workspaceFolder}/.pixi/envs/default/bin/python"
+    "python.useEnvironmentsExtension": false
 }
