@@ -1,0 +1,6 @@
+https://data.4tu.nl/datasets/905e1d81-6fc0-472a-91b3-000ec57454ff es un repositorio. En la página web, bajo Data-
+Files (47), están los ficheros que quiero descargar. No quiero bajar todos, solo:
+
+Todos los ficheros de forma: submats_4_T4.pbz2 que van del T4 a T33 (incluido).
+python_tools.zip
+Me gustaría tener un script en python que me los descargase. Quiero algo sencillo y robusto. Plan de trabajo para hacer ese script.
