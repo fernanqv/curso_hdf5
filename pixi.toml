@@ -12,6 +12,11 @@ h5py = ">=3.10,<4"
 hdf5 = { version = ">=1.14,<2", build = "nompi_*" }
 jupyterlab = ">=4,<5"
 ipykernel = ">=6,<8"
+xarray = ">=2026.9.0,<2027"
+matplotlib = ">=3.11.2,<4"
+libnetcdf = ">=4.10.1,<5"
+netcdf4 = ">=1.7.5,<2"
+h5netcdf = ">=1.9.0,<2"
 
 [tasks]
 lab = "jupyter lab"
